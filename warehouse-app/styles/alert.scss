@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.alert-success {
+	@apply bg-green-50 text-green-600 border-green-500;
+}
+
+.alert-warning {
+	@apply bg-orange-50 text-orange-600 border-orange-500;
+}
+
+.alert-danger {
+	@apply bg-red-50 text-red-600 border-red-500;
+}
